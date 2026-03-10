@@ -1,0 +1,185 @@
+body 
+{.btn-link {
+    display: inline-block;
+    padding: 14px 30px;
+    margin: 15px 0; /* 🔥 Espacio vertical */
+    background: linear-gradient(45deg, yellow, blue, red);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+}
+
+hr {
+    border: none;
+    height: 4px;
+    width: 60%;
+    margin: 40px auto;
+    border-radius: 10px;
+    background: linear-gradient(90deg, yellow, blue, red);
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+hr:hover {
+    box-shadow: 
+        0 0 10px yellow,
+        0 0 20px blue,
+        0 0 30px red;
+}
+
+.lista-emoji {
+    list-style: none;
+    padding-left: 0;
+    text-align: left;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.lista-emoji li {
+    padding: 8px 0;
+    font-size: 16px;
+    border-left: 3px solid #8a2be2;
+    padding-left: 10px;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a0033, #000);
+    color: white;
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #FFD700, #0033A0, #CE1126);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+
+    animation: glowBreath 2s infinite alternate;
+}
+
+@keyframes glowBreath {
+    from {
+        box-shadow: 
+            0 0 5px #FFD700,
+            0 0 10px #0033A0,
+            0 0 15px #CE1126;
+    }
+    to {
+        box-shadow: 
+            0 0 20px #FFD700,
+            0 0 35px #0033A0,
+            0 0 50px #CE1126;
+    }
+}
+
+.welcome-top {
+    position: fixed;
+    top: -80px; /* empieza fuera de la pantalla */
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* Colores bandera Ecuador */
+    background: linear-gradient(
+        to bottom,
+        #FFD700 0%,      /* Amarillo */
+        #FFD700 50%,     /* Amarillo ocupa la mitad */
+        #0033A0 50%,     /* Azul */
+        #0033A0 75%,     /* Azul */
+        #CE1126 75%,     /* Rojo */
+        #CE1126 100%     /* Rojo */
+    );
+
+    color: white;
+    padding: 15px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+
+    animation: slideDown 0.6s ease forwards,
+               slideUp 0.6s ease 3s forwards;
+}
+
+/* Baja */
+@keyframes slideDown {
+    to {
+        top: 30px;
+    }
+}
+
+/* Sube y desaparece */
+@keyframes slideUp {
+    to {
+        top: -80px;
+        opacity: 0;
+    }
+}
+
+.logo-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.logo {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 40px auto;
+    transition: 0.3s ease;
+
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+} 
+
+.seccion-actualizaciones{
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px;
+
+    background: rgba(0,0,0,0.35);
+    border-radius: 12px;
+
+    border-left: 4px solid #00ffff;
+    box-shadow: 0 0 25px rgba(0,255,255,0.2);
+}
+
+.lista-emoji{
+    list-style: none;
+    padding-left: 0;
+}
+
+.seccion-actualizaciones ul{
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.seccion-actualizaciones u{
+    display:block;
+    margin-top:40px;
+    font-size:20px;
+    font-weight:bold;
+    color:#00ffff;
+}
+
+.lista-emoji li{
+    margin:12px 0;
+    padding:10px 15px;
+
+    background: rgba(255,255,255,0.03);
+    border-left:3px solid #00ffff;
+    border-radius:6px;
+}

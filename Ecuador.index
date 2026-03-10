@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ecuador Roleplay | ER:LC</title>
+</head>
+
+<body>
+
+    <h1>
+        Te invitamos a formar parte de este grandioso servidor de rol, inspirado en Ecuador.
+        <br>
+        <strong>
+            Aquí podrás proteger, servir, impartir justicia, administrar el país o incluso liderar tu propia organización.
+        </strong>
+    </h1>
+
+    <hr>
+
+<div class="seccion-actualizaciones"> 
+    <p><strong>👮 Policía Nacional del Ecuador</strong></p>
+
+    <p><i>
+        <u>Grupo de Intervención y Rescate.</u>
+        <u>Grupo de Operaciones Especiales</u>
+        <u>Policía Judicial</u>
+        <u>Unidad de Mantenimiento del Orden</u>
+    </i></p>
+
+    <ul class="lista-emoji">
+        <li>👮 Policía Nacional del Ecuador</li>
+        <li>🎖️ Fuerzas Armadas del Ecuador</li>
+        <li>💰 Bandas Criminales</li>
+        <li>⚖️  Gobierno y Justicia</li>
+    </ul>
+
+    <p><i>
+        Presidente de la República, Vicepresidente, Ministros, Jueces, Abogados y fiscales.
+    </i></p>
+
+    <hr>
+
+    <h2><u>🛡️  Staff Administrativo</u></h2>
+
+    <ul class="lista-emoji">
+        <li>🛠 Supervisa y hace cumplir las normas del servidor.</li>
+        <li>🧭 Monitorea el comportamiento de los jugadores y prevenir abusos o anti-rol.</li>
+        <li>⚙ Administra roles, permisos y funcionamiento técnico del servidor.</li>
+    </ul>
+
+        <strong>
+            Te invitamos a unirte y ser parte de este gran proyecto, hecho con realismo, compromiso y orgullo ecuatoriano.
+        </strong>
+</div>
+    <hr>
+
+    <div class="welcome-top">
+        Bienvenido a la pagina web de Ecuador RP
+    </div>
+
+    <br>
+
+    <a href="https://discord.gg/hkqD6dwZfa" class="btn-link" target="_blank" rel="noopener noreferrer">
+        Únete a nuestro servidor de Discord
+    </a>
+
+     <a href="https://giovanni-hash-creator.github.io/ecuador-rp-liverys/" class="btn-link" target="_blank" rel="noopener noreferrer">
+        Entra a nuestra otra pagina para ver nuestras liverys y uniformes
+    </a>
+
+    <br><br>
+
+    <a href="https://www.tiktok.com/@ecuadoroleplay?is_from_webapp=1&sender_device=pc" class="btn-link" target="_blank" rel="noopener noreferrer">
+        Mira nuestra cuenta de TikTok para ver lo que publicamos
+    </a>
+
+	 <a href="https://www.roblox.com/es/games/2534724415/Emergency-Response-Liberty-County" class="btn-link" target="_blank" rel="noopener noreferrer">
+        Este es el juego donde tenemos nuestro servidor privado y hacemos Roleplay
+    </a>
+
+<img src="https://i.postimg.cc/tT6RQ91t/Logo_ECRP.png" class="logo">
+
+<!--Actualizaciones-->
+
+<div class="seccion-actualizaciones">
+
+<h3><u>👀 Ultimas actualizaciones del servidor</u></h3>
+    <ul class="lista-emoji">
+       <li><u>Sistema de Territorios : </u></li>
+        <li><i>Se ha implementado oficialmente el nuevo sistema de territorios dentro del servidor.
+Las organizaciones ilegales ahora podrán disputar y conquistar territorios mediante el sistema establecido en normativa.</i></li>
+<li><u>Safe Zones - Sistema Automatico</u></li>
+<li><i>Se ha mejorado el sistema de zonas seguras.
+Ahora el sistema detecta automáticamente cuando un usuario comete antirol dentro de Safe Zone (ejemplo: matar en spawn) y aplicará sanciones sin necesidad de intervención inmediata del staff.</i></li>
+    </ul>
+    
+
+<u>Configuración actual</u>
+<ul class="lista-emoji">
+    <li> 2 advertencias automáticas mediante el comando :pm</li>
+    <li>Al superar las advertencias → <b>Kick automático del servidor ERLC</b></li>
+    <li>Actualmente el sistema se encuentra en <b>fase beta</b> y está activo en los siguientes lugares ⬇️</li>
+    <li>Armería</li>
+    <li>Spawn River City</li>
+</ul>
+
+<b>Próximas Actualizaciones</b>
+<i>Seguimos trabajando en nuevas funciones para mejorar la experiencia del servidor</i>
+
+<ul class="lista-emoji">
+    <li><b>🌿 Sistema de Drogas</b></li>
+    <li><b>💰 Sistema de Economía Realista</b></li>
+</ul>
+
+<b>Estas funciones se estarán implementando progresivamente en próximas actualizaciones.</b>
+<b>Toda la información y sistemas que sean modificados o ajustados se anunciaran en esta seccion.</b>
+
+<b>¡Le agradecemos profundamente por haber leido esta parte y haber entrado al sitio para saber mas del servidor de Roleplay. 💛💙❤️</b>
+</div>
+</body>
+</html>
